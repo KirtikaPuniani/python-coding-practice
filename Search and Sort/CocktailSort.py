@@ -2,7 +2,7 @@
 # Cocktail Sort is a variation of Bubble Sort that traverses the list in both directions alternately. While Bubble Sort only moves larger elements to the end in each pass, Cocktail Sort also moves smaller elements to the 
 # beginning, improving efficiency in partially sorted arrays.
 
-How Cocktail Sort Works:
-    Forward Pass: Traverse the array from left to right. Swap adjacent elements if the left one is greater than the right. After this pass, the largest element moves to the end.
-    Backward Pass: Traverse from right to left. Swap adjacent elements if the right one is smaller. After this pass, the smallest element moves to the beginning.
-    Repeat: Continue both passes alternately until no swaps are needed.
+# How Cocktail Sort Works:
+#     Forward Pass: Traverse the array from left to right. Swap adjacent elements if the left one is greater than the right. After this pass, the largest element moves to the end.
+#     Backward Pass: Traverse from right to left. Swap adjacent elements if the right one is smaller. After this pass, the smallest element moves to the beginning.
+#     Repeat: Continue both passes alternately until no swaps are needed.
