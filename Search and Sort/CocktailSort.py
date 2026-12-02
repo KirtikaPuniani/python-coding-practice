@@ -41,3 +41,14 @@ cocktailSort(arr)
 print(arr)
 for i in range(len(arr)):
     print("%d" % arr[i], end=" ")
+    
+    
+    
+Explanation:
+    n = len(a): Stores the total number of elements in the list.
+    swapped = True: Used as a flag to track if any swap occurs.
+    Forward pass (for i in range(start, end):): Compares adjacent elements and swaps if out of order.
+    if (a[i] > a[i + 1]): a[i], a[i + 1] = a[i + 1], a[i]: Moves the largest element to the right end.
+    if (swapped == False): break: Stops when no swaps occur, meaning the array is sorted.
+    Backward pass (for i in range(end - 1, start - 1, -1):): Moves the smallest element to the left end.
+    if (a[i] > a[i + 1]): a[i], a[i + 1] = a[i + 1], a[i]: Performs reverse swapping.
