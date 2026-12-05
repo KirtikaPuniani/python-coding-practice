@@ -21,3 +21,22 @@
 # 9. Compare 3 and 4, in order, move forward.
 
 # Final sorted list: [2, 3, 4, 5]
+
+
+def gnomeSort(arr, n):
+    index = 0
+    while index < n:
+        if index == 0:
+            index += 1
+        if arr[index] >= arr[index - 1]:
+            index += 1
+        else:
+            arr[index], arr[index - 1] = arr[index - 1], arr[index]
+            index -= 1
+    return arr
+
+arr = [34, 2, 10, -9]
+n = len(arr)
+
+arr = gnomeSort(arr, n)
+print(*arr)
