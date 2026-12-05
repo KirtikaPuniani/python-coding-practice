@@ -40,3 +40,16 @@ n = len(arr)
 
 arr = gnomeSort(arr, n)
 print(*arr)
+
+
+
+
+# Explanation:
+    # ind = 0: Initialize the starting position at the first element.
+    # while ind < n: Continue the loop until the entire list is traversed.
+    # if ind == 0: If we are at the start, move one step forward since there’s nothing to compare.
+    # if arr[ind] >= arr[ind- 1]: If the current element is in correct order with the previous one, move forward.
+    # else: If the elements are out of order, swap them.
+    # arr[index], arr[index - 1] = arr[index - 1], arr[index]: Swap adjacent elements that are not in order.
+    # index -= 1: After swapping, move one step back to recheck the order.
+    # return arr: Once all elements are in the correct order, return the sorted list.
