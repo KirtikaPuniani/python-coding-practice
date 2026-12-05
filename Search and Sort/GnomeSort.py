@@ -6,3 +6,18 @@
 # 3. If the current element is greater than or equal to the previous element, move one step forward.
 # 4. If the current element is smaller than the previous element, swap both elements and move one step backward.
 # 5. Repeat steps 2-4 until the end of the array is reached.
+
+# Illustration of Gnome Sort
+# Let’s take an example: Input: [5, 3, 2, 4]
+
+# 1. Compare 5 and 3, out of order, swap -> [3, 5, 2, 4], move one step back.
+# 2. At start, move forward.
+# 3. Compare 5 and 2, out of order, swap -> [3, 2, 5, 4], move one step back.
+# 4. Compare 3 and 2, out of order, swap -> [2, 3, 5, 4], move one step back.
+# 5. At start, move forward.
+# 6. Compare 2 and 3, in order, move forward.
+# 7. Compare 3 and 5, in order, move forward.
+# 8. Compare 5 and 4, out of order, swap -> [2, 3, 4, 5], move one step back.
+# 9. Compare 3 and 4, in order, move forward.
+
+# Final sorted list: [2, 3, 4, 5]
