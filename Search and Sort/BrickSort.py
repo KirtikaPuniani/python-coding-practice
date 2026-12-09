@@ -8,9 +8,9 @@
 #     Explanation: The algorithm alternates between odd and even phases, comparing and swapping elements in each phase until the array is sorted.
 
 
-Algorithm Steps
-Start with an unsorted array.
-Perform an odd phase, where each odd-indexed element is compared with the next one and swapped if needed.
-Perform an even phase, where even-indexed elements are compared with the next one and swapped if needed.
-Repeat the odd and even phases alternately until no swaps are needed.
-The array becomes fully sorted when both passes make no swaps.
+# Algorithm Steps:
+#     1. Start with an unsorted array.
+#     2. Perform an odd phase, where each odd-indexed element is compared with the next one and swapped if needed.
+#     3. Perform an even phase, where even-indexed elements are compared with the next one and swapped if needed.
+#     4. Repeat the odd and even phases alternately until no swaps are needed.
+#     5. The array becomes fully sorted when both passes make no swaps.
