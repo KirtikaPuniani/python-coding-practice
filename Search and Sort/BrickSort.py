@@ -14,3 +14,14 @@
 #     3. Perform an even phase, where even-indexed elements are compared with the next one and swapped if needed.
 #     4. Repeat the odd and even phases alternately until no swaps are needed.
 #     5. The array becomes fully sorted when both passes make no swaps.
+
+
+
+Working of Odd-Even Sort
+    Let’s understand how the algorithm works step by step using the example [34, 2, 10, -9]:
+        Initial Array: [34, 2, 10, -9]
+    Odd Phase (Compare indices 1 and 2): 2 and 10 are already in order -> [34, 2, 10, -9]
+    Even Phase (Compare indices 0 and 1, 2 and 3): Swap 34 and 2 -> [2, 34, 10, -9] and Swap 10 and -9 -> [2, 34, -9, 10]
+    Next Odd Phase: Compare 34 and -9 -> swap -> [2, -9, 34, 10]
+    Next Even Phase: Compare 2 and -9 -> swap -> [-9, 2, 34, 10] and Compare 34 and 10 -> swap -> [-9, 2, 10, 34]
+    No further swaps needed the array is now sorted.
