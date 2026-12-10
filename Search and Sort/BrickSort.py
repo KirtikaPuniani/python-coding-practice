@@ -25,3 +25,27 @@
 #     Next Odd Phase: Compare 34 and -9 -> swap -> [2, -9, 34, 10]
 #     Next Even Phase: Compare 2 and -9 -> swap -> [-9, 2, 34, 10] and Compare 34 and 10 -> swap -> [-9, 2, 10, 34]
 #     No further swaps needed the array is now sorted.
+
+
+
+#Using odd-even sort algorithm to sort an array
+def oddEvenSort(arr):
+    isSorted = 0
+    while isSorted == 0:
+        isSorted = 1
+        
+        #Odd phase
+        for i in range(1, len(arr)-1, 2):
+            if arr[i] > arr[i+1]:
+                arr[i], arr[i+1] = arr[i+1], arr[i]
+                isSorted = 0
+
+        #Even phase
+        for i in range(0, len(arr)-1, 2):
+            if arr[i] > arr[i+1]:
+                arr[i], arr[i+1] = arr[i+1], arr[i]
+                isSorted = 0
+
+arr = [34, 2, 10, -9]
+oddEvenSort(arr)
+print(*arr)
