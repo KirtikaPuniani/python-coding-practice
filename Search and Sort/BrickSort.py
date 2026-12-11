@@ -49,3 +49,10 @@ def oddEvenSort(arr):
 arr = [34, 2, 10, -9]
 oddEvenSort(arr)
 print(*arr)
+
+
+# Explanation:
+#     The variable isSorted ensures the loop runs until no swaps occur.
+#     In each odd phase, elements at indices 1, 3, 5, … are compared with their next element.
+#     In the even phase, elements at indices 0, 2, 4, … are compared similarly.
+#     The swapping process continues until all elements are in the correct order.
