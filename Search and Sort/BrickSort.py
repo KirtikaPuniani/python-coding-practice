@@ -56,3 +56,11 @@ print(*arr)
 #     In each odd phase, elements at indices 1, 3, 5, … are compared with their next element.
 #     In the even phase, elements at indices 0, 2, 4, … are compared similarly.
 #     The swapping process continues until all elements are in the correct order.
+
+
+
+
+
+
+#Using NumPy for Vectorized Odd-Even Sorting
+# For larger datasets, NumPy can be used to optimize comparison and swapping using vectorized operations, which reduces execution time significantly compared to standard loops.
