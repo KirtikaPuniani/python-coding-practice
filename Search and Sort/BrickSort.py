@@ -90,3 +90,8 @@ def oddEvenSort_np(arr):
 
 arr = [34, 2, 10, -9]
 print("Sorted array:", oddEvenSort_np(arr))
+
+# Explanation:
+#     The list is converted to a NumPy array for vectorized processing.
+#     arr[1:n-1:2] and arr[2:n:2] select odd and even-indexed pairs.
+#     Boolean masks like odd_pairs help identify where swaps are needed.
