@@ -95,3 +95,25 @@ print("Sorted array:", oddEvenSort_np(arr))
 #     The list is converted to a NumPy array for vectorized processing.
 #     arr[1:n-1:2] and arr[2:n:2] select odd and even-indexed pairs.
 #     Boolean masks like odd_pairs help identify where swaps are needed.
+
+
+
+#using built-in sorted() function to sort an array
+def oddEvenSort_builtin(arr, n):
+    isSorted = 0
+    while isSorted == 0:
+        isSorted = 1
+        
+        #Sort odd and even indexed parts separately
+        arr[1::2], arr[2::2] = sorted(arr[1::2]), sorted(arr[2::2])
+        
+        #Perform even phase swaps if needed
+        for i in range(0, n-1, 2):
+            if arr[i] > arr[i+1]:
+                arr[i], arr[i+1] = arr[i+1], arr[i]
+                isSorted = 0
+
+arr = [34, 2, 10, -9]
+n = len(arr)
+oddEvenSort_builtin(arr, n)
+print("Sorted array:", arr)
