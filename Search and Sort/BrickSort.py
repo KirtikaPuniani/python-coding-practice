@@ -117,3 +117,8 @@ arr = [34, 2, 10, -9]
 n = len(arr)
 oddEvenSort_builtin(arr, n)
 print("Sorted array:", arr)
+
+#Explanation:
+#   The slicing arr[1::2] and arr[2::2] extract the odd and even indexed elements.
+#   sorted() sorts these slices internally, simplifying comparison logic.
+#   The second loop ensures the final adjustments are made to complete sorting.
