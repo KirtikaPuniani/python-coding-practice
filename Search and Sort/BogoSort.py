@@ -6,3 +6,23 @@
 # 2. Repeatedly shuffle the list randomly.
 # 3. After each shuffle, check if the list is sorted.
 # 4. Stop when the list becomes sorted.
+
+import random
+def bogoSort(arr):
+    while True:
+        sorted_flag = True
+        for i in range(len(arr) - 1):
+            if arr[i] > arr[i + 1]:
+                sorted_flag = False
+                break
+        if sorted_flag:
+            break
+    
+        n = len(arr)
+        for i in range(n):
+            j = random.randint(0, n - 1)
+            arr[i], arr[j] = arr[j], arr[i]
+
+arr = [34, 2, 10, -9]
+bogoSort(arr)
+print("Sorted array:", arr)
