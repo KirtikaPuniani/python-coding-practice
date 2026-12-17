@@ -47,3 +47,8 @@ def bogo_sort(arr):
 arr = [3, 2, 4, 1, 0, 5]
 bogo_sort(arr)
 print("Sorted array:", *arr)
+
+# Explanation:
+#     random.shuffle(arr): randomly rearranges elements.
+#     sorted(arr): returns a sorted copy for comparison.
+#     The process repeats until both lists match.
