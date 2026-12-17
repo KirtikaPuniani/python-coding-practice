@@ -26,3 +26,9 @@ def bogoSort(arr):
 arr = [34, 2, 10, -9]
 bogoSort(arr)
 print("Sorted array:", arr)
+
+# Explanation:
+#     while True: keeps the process running until the list becomes sorted.
+#     The inner loop checks if each element is ≤ the next.
+#     If not sorted, it shuffles the array using random swaps.
+#     The loop stops once the array becomes sorted.
