@@ -32,3 +32,18 @@ print("Sorted array:", arr)
 #     The inner loop checks if each element is ≤ the next.
 #     If not sorted, it shuffles the array using random swaps.
 #     The loop stops once the array becomes sorted.
+
+
+
+
+
+#BogoSort - Using Built-in Functions
+import random
+
+def bogo_sort(arr):
+    while arr != sorted(arr):
+        random.shuffle(arr)
+
+arr = [3, 2, 4, 1, 0, 5]
+bogo_sort(arr)
+print("Sorted array:", *arr)
