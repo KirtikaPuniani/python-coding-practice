@@ -52,3 +52,9 @@ print("Sorted array:", *arr)
 #     random.shuffle(arr): randomly rearranges elements.
 #     sorted(arr): returns a sorted copy for comparison.
 #     The process repeats until both lists match.
+
+
+
+
+
+
