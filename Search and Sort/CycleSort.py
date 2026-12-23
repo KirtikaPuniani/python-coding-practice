@@ -65,3 +65,14 @@ for cycle_start in range(0, n - 1):
 
 print("Sorted Array:", arr)
 print("Number of writes:", writes)
+
+
+# Explanation:
+    # for cycleStart in range(0, n - 1): Loop through the array to find cycles.
+    # item = arr[cycleStart] -> Pick the item to place in its correct position.
+    # pos = cycleStart; for i in range(cycleStart + 1, n): if arr[i] < item: pos += 1 -> Count elements smaller than item to find its correct position.
+    # if pos == cycleStart: continue -> Skip if the item is already in the correct position.
+    # while item == arr[pos]: pos += 1 -> Skip duplicates.
+    # arr[pos], item = item, arr[pos]; writes += 1 -> Place the item and increment writes.
+    # while pos != cycleStart: Rotate remaining items in the cycle.
+    # Same steps are repeated to place each element in its cycle.
