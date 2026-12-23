@@ -27,3 +27,41 @@
     #Cycle Start 3: item = 4 -> already in correct position, skip
 
 #Sorted Array: [1, 2, 3, 4]
+
+
+arr = [2, 4, 5, 1, 3]
+writes = 0
+n = len(arr)
+for cycle_start in range(0, n - 1):
+    item = arr[cycle_start]
+    pos = cycle_start
+
+    for i in range(cycle_start + 1, n):
+        if arr[i] < item:
+            pos += 1
+
+    if pos == cycle_start:
+        continue
+
+    while item == arr[pos]:
+        pos += 1
+
+    if pos != cycle_start:
+        arr[pos], item = item, arr[pos]
+        writes += 1
+
+    while pos != cycle_start:
+        pos = cycle_start
+        for i in range(cycle_start + 1, n):
+            if arr[i] < item:
+                pos += 1
+
+        while item == arr[pos]:
+            pos += 1
+
+        if item != arr[pos]:
+            arr[pos], item = item, arr[pos]
+            writes += 1
+
+print("Sorted Array:", arr)
+print("Number of writes:", writes)
