@@ -4,3 +4,11 @@
 # Example:
 #     Input: arr = [2, 4, 5, 3, 1]
 #     Output: arr = [1 2 3 4 5]
+
+
+# How Stooge Sort Works:
+#     1. Compare the first and last elements of the array. If the first element is greater, swap them.
+#     2. If the array has more than two elements:
+#         a. Recursively sort the first 2/3 of the array.
+#         b. Recursively sort the last 2/3 of the array.
+#         c. Recursively sort the first 2/3 again to confirm the middle elements are in place.
