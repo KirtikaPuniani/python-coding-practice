@@ -14,8 +14,6 @@
 #         c. Recursively sort the first 2/3 again to confirm the middle elements are in place.
 
 
-
-
 def stoogesort(arr, l, h):
     if l >= h:
         return
@@ -32,3 +30,11 @@ def stoogesort(arr, l, h):
 arr = [2, 4, 5, 3, 1]
 stoogesort(arr, 0, len(arr) - 1)
 print("Sorted array:", arr)
+
+
+#Explanation:
+    # if arr[l] > arr[h]: arr[l], arr[h] = arr[h], arr[l]: Swaps first and last elements if they are in the wrong order.
+    # t = (h - l + 1) // 3: Calculates one-third of the current array length.
+    # stoogesort(arr, l, h - t): Recursively sorts the first two-thirds.
+    # stoogesort(arr, l + t, h): Recursively sorts the last two-thirds.
+    # stoogesort(arr, l, h - t): Sorts the first two-thirds again to ensure correct order of middle elements.
