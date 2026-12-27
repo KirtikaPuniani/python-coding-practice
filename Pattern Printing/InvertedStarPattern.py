@@ -19,3 +19,7 @@ i = n
 while i > 0:
     print((n - i) * ' ' + i * '*')
     i -= 1
+    
+# Explanation:
+#     Starts from i = n and decreases by 1 each time (i -= 1).
+#     The number of spaces increases with each iteration, while the number of stars decreases.
