@@ -23,3 +23,9 @@ while i > 0:
 # Explanation:
 #     Starts from i = n and decreases by 1 each time (i -= 1).
 #     The number of spaces increases with each iteration, while the number of stars decreases.
+
+
+
+#Using list comprehension:
+n = 5
+[print((n - i) * ' ' + i * '*') for i in range(n, 0, -1)]
