@@ -26,6 +26,7 @@ while i > 0:
 
 
 
+
 #Using list comprehension:
 n = 5
 [print((n - i) * ' ' + i * '*') for i in range(n, 0, -1)]
@@ -33,3 +34,14 @@ n = 5
 #Explanation:
     #The list comprehension iterates from n down to 1 using range(n, 0, -1).
     #For each iteration, it prints spaces and stars in the required pattern.
+    
+    
+    
+    
+
+#Using Recursion:
+def pattern(n, space = 0):
+    if n > 0:
+        print(space * ' ' + n * '*')
+        pattern(n - 1, space + 1)
+pattern(5)
