@@ -45,3 +45,7 @@ def pattern(n, space = 0):
         print(space * ' ' + n * '*')
         pattern(n - 1, space + 1)
 pattern(5)
+
+#Explanation:
+    #"pattern" function prints n stars with leading spaces.
+    #then recursively calls itself with one less star and one more space.
