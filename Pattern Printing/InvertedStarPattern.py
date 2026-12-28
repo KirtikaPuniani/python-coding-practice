@@ -29,3 +29,7 @@ while i > 0:
 #Using list comprehension:
 n = 5
 [print((n - i) * ' ' + i * '*') for i in range(n, 0, -1)]
+
+#Explanation:
+    #The list comprehension iterates from n down to 1 using range(n, 0, -1).
+    #For each iteration, it prints spaces and stars in the required pattern.
