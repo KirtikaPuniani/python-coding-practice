@@ -1,3 +1,1 @@
 #Double Sided Staircase Pattern
-
-
